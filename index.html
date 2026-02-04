@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Online Auction</h1>
+    <button id="logout" onclick="logout()">Logout</button>
+
+    <div class="card">
+        <h2>Create Auction</h2>
+        <input type="text" id="itemName" placeholder="Item Name">
+        <input type="number" id="startPrice" placeholder="Starting Price">
+        <button onclick="createAuction()">Create Auction</button>
+    </div>
+
+    <div class="card">
+        <h2>Live Auction</h2>
+        <p><b>Item:</b> <span id="displayItem">---</span></p>
+        <p><b>Current Bid:</b> $<span id="displayBid">---</span></p>
+        <input type="number" id="bidAmount" placeholder="Enter your bid">
+        <button onclick="placeBid()">Place Bid</button>
+        <p id="message"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Online Auction</h1>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="card">
+        <h2>Create Auction</h2>
+        <input type="text" id="itemName" placeholder="Item Name">
+        <input type="number" id="startPrice" placeholder="Starting Price">
+        <button onclick="createAuction()">Create Auction</bu

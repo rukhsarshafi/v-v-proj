@@ -1,0 +1,100 @@
+/* ---------- General Styles ---------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* ---------- Headings ---------- */
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* ---------- Input Fields ---------- */
+input[type="text"], input[type="email"], input[type="password"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* ---------- Buttons ---------- */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* ---------- Messages ---------- */
+#message {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    color: red;
+}
+
+/* ---------- Links ---------- */
+a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Auction Cards ---------- */
+.card {
+    background: #e6f2ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ---------- Logout Button ---------- */
+#logout {
+    background: #f44336;
+}
+
+#logout:hover {
+    background: #d32f2f;
+}
+
+/* ---------- Colored Login Page ---------- */
+.login-bg {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-bg .container {
+    background: #fff;
+    width: 400px;
+}
